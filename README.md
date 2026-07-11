@@ -1,4 +1,5 @@
 # Car Evaluation - Multi-Class Classification Project
+INTERN ID - CITS4366
 
 Multi-class classification model predicting a car's overall acceptability (`unacc`, `acc`, `good`, `vgood`) from 6 categorical attributes describing price and technical characteristics.
 
